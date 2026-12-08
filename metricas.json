@@ -1,15 +1,15 @@
 {
-  "actualizado": "2026-11-30",
-  "herramienta": "Lighthouse 13.6.0 · simulación de celular · servidores de Google (PageSpeed Insights)",
+  "actualizado": "2026-12-07",
+  "herramienta": "Lighthouse 13.7.0 · simulación de celular · servidores de Google (PageSpeed Insights)",
   "sitios": {
     "tatuador": {
-      "rendimiento": 96,
+      "rendimiento": 99,
       "accesibilidad": 97,
       "buenasPracticas": 100,
       "seo": 100,
-      "pesoKB": 736,
-      "lcpSeg": 1.6,
-      "medido": "2026-11-30",
+      "pesoKB": 737,
+      "lcpSeg": 1.5,
+      "medido": "2026-12-07",
       "corridas": 3,
       "fuente": "pagespeed"
     },
@@ -20,29 +20,29 @@
       "seo": 100,
       "pesoKB": 465,
       "lcpSeg": 1.5,
-      "medido": "2026-11-30",
+      "medido": "2026-12-07",
       "corridas": 3,
       "fuente": "pagespeed"
     },
     "libreria": {
-      "rendimiento": 86,
+      "rendimiento": 89,
       "accesibilidad": 96,
       "buenasPracticas": 96,
       "seo": 100,
       "pesoKB": 1155,
-      "lcpSeg": 4.1,
-      "medido": "2026-11-30",
+      "lcpSeg": 3.5,
+      "medido": "2026-12-07",
       "corridas": 3,
       "fuente": "pagespeed"
     },
     "artista": {
-      "rendimiento": 97,
+      "rendimiento": 99,
       "accesibilidad": 100,
       "buenasPracticas": 100,
       "seo": 100,
       "pesoKB": 1283,
-      "lcpSeg": 1.7,
-      "medido": "2026-11-30",
+      "lcpSeg": 1,
+      "medido": "2026-12-07",
       "corridas": 3,
       "fuente": "pagespeed"
     },
@@ -53,7 +53,7 @@
       "seo": 60,
       "pesoKB": 148,
       "lcpSeg": 1.5,
-      "medido": "2026-11-30",
+      "medido": "2026-12-07",
       "corridas": 3,
       "fuente": "pagespeed"
     },
@@ -64,7 +64,7 @@
       "seo": 100,
       "pesoKB": 119,
       "lcpSeg": 2.7,
-      "medido": "2026-11-30",
+      "medido": "2026-12-07",
       "corridas": 3,
       "fuente": "pagespeed"
     }
