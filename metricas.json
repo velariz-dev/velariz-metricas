@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15",
+  "actualizado": "2026-12-21",
   "herramienta": "Lighthouse 13.8.0 · simulación de celular · servidores de Google (PageSpeed Insights)",
   "sitios": {
     "tatuador": {
@@ -7,9 +7,9 @@
       "accesibilidad": 97,
       "buenasPracticas": 100,
       "seo": 100,
-      "pesoKB": 736,
+      "pesoKB": 737,
       "lcpSeg": 1.5,
-      "medido": "2026-12-15",
+      "medido": "2026-12-21",
       "corridas": 3,
       "fuente": "pagespeed"
     },
@@ -20,18 +20,18 @@
       "seo": 100,
       "pesoKB": 465,
       "lcpSeg": 1.5,
-      "medido": "2026-12-15",
+      "medido": "2026-12-21",
       "corridas": 3,
       "fuente": "pagespeed"
     },
     "libreria": {
-      "rendimiento": 91,
+      "rendimiento": 97,
       "accesibilidad": 96,
       "buenasPracticas": 96,
       "seo": 100,
       "pesoKB": 1155,
-      "lcpSeg": 3.5,
-      "medido": "2026-12-15",
+      "lcpSeg": 2.5,
+      "medido": "2026-12-21",
       "corridas": 3,
       "fuente": "pagespeed"
     },
@@ -42,7 +42,7 @@
       "seo": 100,
       "pesoKB": 1283,
       "lcpSeg": 0.9,
-      "medido": "2026-12-15",
+      "medido": "2026-12-21",
       "corridas": 3,
       "fuente": "pagespeed"
     },
@@ -53,7 +53,7 @@
       "seo": 60,
       "pesoKB": 149,
       "lcpSeg": 1.5,
-      "medido": "2026-12-15",
+      "medido": "2026-12-21",
       "corridas": 3,
       "fuente": "pagespeed"
     },
@@ -64,7 +64,7 @@
       "seo": 100,
       "pesoKB": 119,
       "lcpSeg": 2.7,
-      "medido": "2026-12-15",
+      "medido": "2026-12-21",
       "corridas": 3,
       "fuente": "pagespeed"
     }
