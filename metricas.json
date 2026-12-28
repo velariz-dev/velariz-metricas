@@ -1,37 +1,37 @@
 {
-  "actualizado": "2026-12-21",
-  "herramienta": "Lighthouse 13.8.0 · simulación de celular · servidores de Google (PageSpeed Insights)",
+  "actualizado": "2026-12-28",
+  "herramienta": "Lighthouse 13.9.0 · simulación de celular · servidores de Google (PageSpeed Insights)",
   "sitios": {
     "tatuador": {
       "rendimiento": 100,
       "accesibilidad": 97,
       "buenasPracticas": 100,
       "seo": 100,
-      "pesoKB": 737,
+      "pesoKB": 736,
       "lcpSeg": 1.5,
-      "medido": "2026-12-21",
+      "medido": "2026-12-28",
       "corridas": 3,
       "fuente": "pagespeed"
     },
     "panaderia": {
-      "rendimiento": 99,
+      "rendimiento": 100,
       "accesibilidad": 94,
       "buenasPracticas": 100,
       "seo": 100,
       "pesoKB": 465,
       "lcpSeg": 1.5,
-      "medido": "2026-12-21",
+      "medido": "2026-12-28",
       "corridas": 3,
       "fuente": "pagespeed"
     },
     "libreria": {
-      "rendimiento": 97,
+      "rendimiento": 92,
       "accesibilidad": 96,
       "buenasPracticas": 96,
       "seo": 100,
       "pesoKB": 1155,
-      "lcpSeg": 2.5,
-      "medido": "2026-12-21",
+      "lcpSeg": 3.4,
+      "medido": "2026-12-28",
       "corridas": 3,
       "fuente": "pagespeed"
     },
@@ -42,7 +42,7 @@
       "seo": 100,
       "pesoKB": 1283,
       "lcpSeg": 0.9,
-      "medido": "2026-12-21",
+      "medido": "2026-12-28",
       "corridas": 3,
       "fuente": "pagespeed"
     },
@@ -51,9 +51,9 @@
       "accesibilidad": 100,
       "buenasPracticas": 100,
       "seo": 60,
-      "pesoKB": 149,
+      "pesoKB": 148,
       "lcpSeg": 1.5,
-      "medido": "2026-12-21",
+      "medido": "2026-12-28",
       "corridas": 3,
       "fuente": "pagespeed"
     },
@@ -64,7 +64,7 @@
       "seo": 100,
       "pesoKB": 119,
       "lcpSeg": 2.7,
-      "medido": "2026-12-21",
+      "medido": "2026-12-28",
       "corridas": 3,
       "fuente": "pagespeed"
     }
